@@ -20,7 +20,7 @@ export default function PromisePage() {
           title="Our Promise"
           subtitle="From the Heart of Assam to Your Cup"
           image="promise-hero.webp"
-          overlay="promise-wave.webp"
+          overlay="promise-hero-couple.webp"
         />
         <Introduction
           theme="promise"

@@ -1,5 +1,5 @@
 // Compresses the original artwork in media-src/ into web-sized files in public/figma/.
-//   PNG  -> WebP, longest side at most 1920px (Logo2.png is kept as PNG for the favicon)
+//   PNG/JPEG -> WebP, longest side at most 1920px (Logo2.png is kept as PNG for the favicon)
 //   MP4  -> H.264 MP4 with no audio track and faststart, sized for how each clip is shown,
 //           plus a smaller <name>-mobile.mp4 that phones load instead (see app/prototype-video.tsx)
 // Run: npm run media:optimize   (originals are never modified)
@@ -30,7 +30,7 @@ async function optimizeImage(file) {
     await copyFile(input, path.join(OUT, file));
     return path.join(OUT, file);
   }
-  const output = path.join(OUT, file.replace(/\.png$/i, ".webp"));
+  const output = path.join(OUT, file.replace(/\.(png|jpe?g)$/i, ".webp"));
   await sharp(input)
     .resize(MAX_IMAGE_SIDE, MAX_IMAGE_SIDE, { fit: "inside", withoutEnlargement: true })
     .webp({ quality: 78, alphaQuality: 85, effort: 6 })
@@ -91,7 +91,7 @@ async function report(input, output, countInput = true) {
 
 await mkdir(path.join(OUT, "video"), { recursive: true });
 
-for (const file of (await readdir(SRC)).filter((f) => /\.png$/i.test(f))) {
+for (const file of (await readdir(SRC)).filter((f) => /\.(png|jpe?g)$/i.test(f))) {
   await report(path.join(SRC, file), await optimizeImage(file));
 }
 for (const file of (await readdir(path.join(SRC, "video"))).filter((f) => /\.mp4$/i.test(f))) {

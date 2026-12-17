@@ -128,15 +128,18 @@ export function StoryCarousel() {
           }}
         >
           <Artwork
-            file="Rectangle101.webp"
-            alt="Historic view of a valley in Assam"
+            file="story-tea-hills.webp"
+            alt="Tea garden terraces winding over green hills"
           />
-          <Artwork file="Rectangle97.webp" alt="Tea country landscape" />
-          <div className="story-layered" aria-hidden="true">
-            <Artwork file="Rectangle98.webp" />
-            <Artwork file="Rectangle99.webp" />
-            <Artwork file="Rectangle100.webp" />
-          </div>
+          <Artwork
+            file="story-misty-hills.webp"
+            alt="Rolling tea hills in morning mist"
+          />
+          <Artwork
+            file="story-gardens-to-cup.webp"
+            className="story-poster"
+            alt="From the Gardens of Assam to Your Cup: a tea picker in a garden rising from a red Assam Apple Valley Tea cup"
+          />
         </div>
       </div>
       <div className="dots story-dots" aria-label="Story photographs">
