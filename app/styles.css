@@ -1,12 +1,12 @@
 @font-face {
   font-family: TASA Orbiter;
-  src: url("/figma/tasa-orbiter.ttf") format("truetype");
+  src: url("/figma/tasa-orbiter.woff2") format("woff2");
   font-weight: 400 800;
   font-display: swap;
 }
 @font-face {
   font-family: Ubuntu;
-  src: url("/figma/ubuntu.ttf") format("truetype");
+  src: url("/figma/ubuntu.woff2") format("woff2");
   font-weight: 400;
   font-display: swap;
 }
