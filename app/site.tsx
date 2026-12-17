@@ -2,9 +2,10 @@ import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { artworkSizes } from "./artwork-sizes";
+import { media } from "./media";
 import { PrototypeVideo } from "./prototype-video";
 
-export const media = (file: string) => `/figma/${file}`;
+export { media };
 export const email = "info@assamapplevalley.com";
 const navigation = [
   ["Home", "/"],

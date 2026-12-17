@@ -19,14 +19,14 @@ export default function PromisePage() {
           page="/our-promise"
           title="Our Promise"
           subtitle="From the Heart of Assam to Your Cup"
-          image="promise-hero.png"
-          overlay="promise-wave.png"
+          image="promise-hero.webp"
+          overlay="promise-wave.webp"
         />
         <Introduction
           theme="promise"
           label="Trust"
           title="A Promise Brewed with Purity"
-          file="promise-range.png"
+          file="promise-range.webp"
           alt="Assam Apple Valley tea varieties"
         />
         <PrototypeVideo
@@ -58,7 +58,7 @@ export default function PromisePage() {
               </Button>
             </div>
             <Artwork
-              file="promise-valley-2.png"
+              file="promise-valley-2.webp"
               className="promise-story-photo"
               alt="Two glasses of tea in the sunlight"
             />

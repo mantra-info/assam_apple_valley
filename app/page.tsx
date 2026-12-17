@@ -22,13 +22,13 @@ const posts = [
     date: "03-06-2026",
     dateTime: "2026-06-03",
     title: "Health Benefits of Drinking Black Tea Daily",
-    file: "Rectangle90.png",
+    file: "Rectangle90.webp",
   },
   {
     date: "01-06-2026",
     dateTime: "2026-06-01",
     title: "Difference Between CTC and Orthodox Tea",
-    file: "Rectangle91.png",
+    file: "Rectangle91.webp",
   },
 ] as const;
 
@@ -61,17 +61,17 @@ export default function HomePage() {
               className="hero-landscape hero-video"
             />
             <Artwork
-              file="25G1.png"
+              file="25G1.webp"
               className="hero-packet"
               alt="Assam Apple Valley tea packet"
               eager
             />
             <Artwork
-              file="384745325E11389126Ecc4E509E9747D4E6Bad78C2.png"
+              file="384745325E11389126Ecc4E509E9747D4E6Bad78C2.webp"
               className="hero-cups"
               eager
             />
-            <Artwork file="hero-leaf-art.png" className="hero-leaves" />
+            <Artwork file="hero-leaf-art.webp" className="hero-leaves" />
           </div>
           <Header current="/" />
           <div className="hero-copy">

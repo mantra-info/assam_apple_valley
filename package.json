@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "media:optimize": "node scripts/optimize-media.mjs",
+    "media:upload": "node scripts/upload-media.mjs"
   },
   "dependencies": {
     "next": "16.4.6",
@@ -17,6 +19,9 @@
     "@types/node": "22.20.5",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
+    "@vercel/blob": "^2.9.0",
+    "ffmpeg-static": "^5.3.0",
+    "sharp": "^0.35.6",
     "typescript": "5.9.3"
   }
 }

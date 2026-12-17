@@ -52,14 +52,14 @@ export default function AboutPage() {
           page="/about"
           title="About Us"
           subtitle="From the Heart of Assam to Your Cup"
-          image="about-hero.png"
-          overlay="about-wave.png"
+          image="about-hero.webp"
+          overlay="about-wave.webp"
         />
         <Introduction
           theme="about"
           label="Our Story"
           title="Why Tea Lovers Choose Us"
-          file="loose-leaf.png"
+          file="loose-leaf.webp"
           alt="Loose black tea leaves above a teacup"
         />
         <AboutValuesReveal>

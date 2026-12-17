@@ -4,10 +4,10 @@ import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { Artwork, Badge, Button, email } from "./site";
 
 const featureImages = [
-  "Rectangle105.png",
-  "Rectangle106.png",
-  "Rectangle107.png",
-  "Rectangle108.png",
+  "Rectangle105.webp",
+  "Rectangle106.webp",
+  "Rectangle107.webp",
+  "Rectangle108.webp",
 ];
 
 export function ProductFeature() {
@@ -128,14 +128,14 @@ export function StoryCarousel() {
           }}
         >
           <Artwork
-            file="Rectangle101.png"
+            file="Rectangle101.webp"
             alt="Historic view of a valley in Assam"
           />
-          <Artwork file="Rectangle97.png" alt="Tea country landscape" />
+          <Artwork file="Rectangle97.webp" alt="Tea country landscape" />
           <div className="story-layered" aria-hidden="true">
-            <Artwork file="Rectangle98.png" />
-            <Artwork file="Rectangle99.png" />
-            <Artwork file="Rectangle100.png" />
+            <Artwork file="Rectangle98.webp" />
+            <Artwork file="Rectangle99.webp" />
+            <Artwork file="Rectangle100.webp" />
           </div>
         </div>
       </div>
@@ -155,10 +155,10 @@ export function StoryCarousel() {
 }
 
 const teas = [
-  ["Nature Gold Strong Tea", "250g", "product-nature.png"],
-  ["Gold Cup", "250g", "product-cup.png"],
-  ["Nature Gold Strong Tea", "250g", "product-nature-alt.png"],
-  ["Premium Strong Tea", "25g", "product-premium.png"],
+  ["Nature Gold Strong Tea", "250g", "product-nature.webp"],
+  ["Gold Cup", "250g", "product-cup.webp"],
+  ["Nature Gold Strong Tea", "250g", "product-nature-alt.webp"],
+  ["Premium Strong Tea", "25g", "product-premium.webp"],
 ] as const;
 
 const productDescription =

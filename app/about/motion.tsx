@@ -44,22 +44,22 @@ export function AboutValuesReveal({ children }: { children: ReactNode }) {
 
 const missionPacks = [
   {
-    file: "mission-jar.png",
+    file: "mission-jar.webp",
     name: "Gold Cup tea jar",
     bounds: [729, -101, 425, 648],
   },
   {
-    file: "mission-gold.png",
+    file: "mission-gold.webp",
     name: "Nature Gold tea",
     bounds: [740, -69, 376, 500],
   },
   {
-    file: "mission-premium.png",
+    file: "mission-premium.webp",
     name: "Premium Strong Tea",
     bounds: [717, -62, 394, 445],
   },
   {
-    file: "mission-nature.png",
+    file: "mission-nature.webp",
     name: "Nature Gold Strong Tea",
     bounds: [715, -88, 402, 518],
     clipMatte: true,
@@ -118,8 +118,8 @@ export function MissionMotion({ children }: { children: ReactNode }) {
 
   return (
     <section className="mission" ref={sectionRef}>
-      <Artwork file="mission-left-deco.png" className="mission-flourish" />
-      <Artwork file="mission-right-deco.png" className="mission-leaves" />
+      <Artwork file="mission-left-deco.webp" className="mission-flourish" />
+      <Artwork file="mission-right-deco.webp" className="mission-leaves" />
       <div className="mission-packages" aria-hidden="true">
         {missionPacks.map((pack, index) => {
           const [left, top, width, height] = pack.bounds;

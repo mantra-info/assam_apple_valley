@@ -1237,7 +1237,7 @@ nav a[aria-current],
     top: calc(297.6 * var(--m));
     width: calc(104.285 * var(--m));
     height: calc(54 * var(--m));
-    background: url("/figma/hero-leaves-mobile.png") 0 0 / 100% 100% no-repeat;
+    background: url("/figma/hero-leaves-mobile.webp") 0 0 / 100% 100% no-repeat;
     -webkit-mask: url("/figma/hero-leaves-mobile-mask.svg") 0 0 / 100% 100%
       no-repeat;
     mask: url("/figma/hero-leaves-mobile-mask.svg") 0 0 / 100% 100% no-repeat

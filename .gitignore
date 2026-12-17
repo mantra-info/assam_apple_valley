@@ -2,3 +2,7 @@ node_modules/
 .next/
 next-env.d.ts
 *.tsbuildinfo
+
+# original full-size artwork (see scripts/optimize-media.mjs)
+media-src/
+.env*.local
