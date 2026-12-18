@@ -75,7 +75,7 @@ export default function HomePage() {
           </div>
           <Header current="/" />
           <div className="hero-copy">
-            <h1>King Of Tea</h1>
+            <h1>The King Of Tea</h1>
             <p>
               Assam Apple Valley delivers a rich, aromatic cup with a bold
               flavor that awakens your senses and refreshes your spirit with
