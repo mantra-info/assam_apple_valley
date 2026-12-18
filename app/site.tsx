@@ -167,18 +167,20 @@ export function Footer() {
             <address>
               Apple Valley Tea House
               <br />
-              2nd Floor, Greenleaf Business Park
+              No. 39/1474E A1
               <br />
-              M.G. Road, Edappally
+              Joyes Garden
               <br />
-              Kochi – 682024
+              North Janatha Road
               <br />
-              Kerala, India
+              Palarivattom,
+              <br />
+              Ernakulam – 682025
             </address>
             <h2>Contact</h2>
             <div className="phone-links">
-              <a href="tel:+917994435258">7994435258</a>
-              <a href="tel:18004255664">18004255664</a>
+              <a href="tel:+917994435258">+91 79944 35258</a>
+              <a href="tel:18004255664">+91 1800 425 5664</a>
               <Artwork file="IconsArrow1.svg" />
             </div>
             <a className="email-link" href={`mailto:${email}`}>
