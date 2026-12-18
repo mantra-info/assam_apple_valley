@@ -126,7 +126,7 @@ export function Header({ current }: { current: SitePath }) {
 
 const socialLinks = [
   ["Facebook", "SocialLink.svg"],
-  ["Instagram", "Instagram.svg"],
+  ["Instagram", "Instagram.svg", "https://www.instagram.com/assam_applevalleytea/"],
   ["WhatsApp", "Whatsapp.svg", "https://wa.me/917994435258"],
   ["YouTube", "YouTube.svg"],
 ] as const;
