@@ -6,7 +6,7 @@ import { media } from "./media";
 import { PrototypeVideo } from "./prototype-video";
 
 export { media };
-export const email = "info@assamapplevalley.com";
+export const email = "care@i20mart.com";
 const navigation = [
   ["Home", "/"],
   ["About Us", "/about"],
