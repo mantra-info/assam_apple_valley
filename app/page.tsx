@@ -17,6 +17,33 @@ const benefits = [
   ["Perfect for Daily Tea Lovers", "Group8.svg"],
 ] as const;
 
+const tastingSteps = [
+  [
+    "Examine the Dry Leaf",
+    "Each sample is spread on white paper and checked for an even grade, rich colour and clean, uniform granules before it is brewed.",
+  ],
+  [
+    "Weigh & Brew",
+    "A precise 2 g of tea is brewed in 100 ml of water heated to just below boiling, when small bubbles begin to rise, in a lidded tasting pot for 5 minutes, so every batch is judged the same way.",
+  ],
+  [
+    "Inspect the Infused Leaf",
+    "The wet leaf is turned out onto the lid and judged for a bright, coppery colour and a fresh, lively aroma.",
+  ],
+  [
+    "Judge the Liquor",
+    "The brewed tea is poured into a white tasting bowl to assess its colour, brightness and clarity.",
+  ],
+  [
+    "Slurp & Taste",
+    "Tasters slurp from a spoon to spray the tea across the palate, rating its strength, body, briskness and malty character.",
+  ],
+  [
+    "The Milk Test",
+    "As most cups are enjoyed as chai, a dash of milk is added to make sure the tea keeps its rich colour and creamy strength.",
+  ],
+] as const;
+
 const posts = [
   {
     date: "03-06-2026",
@@ -137,6 +164,31 @@ export default function HomePage() {
 
         <ProductFeature />
         <QualityProcess />
+
+        <section className="tasting" id="tasting">
+          <div className="container">
+            <div className="tasting-heading">
+              <Badge>Tea Tasting</Badge>
+              <h2>How We Taste Every Batch</h2>
+              <p>
+                Before any tea earns the Assam Apple Valley name, it goes
+                through the same time-honoured cupping ritual followed by
+                professional tea tasters across Assam.
+              </p>
+            </div>
+            <ol className="tasting-steps">
+              {tastingSteps.map(([title, description], index) => (
+                <li key={title}>
+                  <span className="tasting-number" aria-hidden="true">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <h3>{title}</h3>
+                  <p>{description}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
 
         <section className="journal" id="journal">
           <Artwork file="Group2.svg" className="journal-leaf" />
