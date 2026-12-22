@@ -167,7 +167,7 @@ export function Footer() {
             <address>
               Apple Valley Tea House
               <br />
-              No. 39/1474E A1
+              No. 39/1474A1
               <br />
               Joyes Garden
               <br />
